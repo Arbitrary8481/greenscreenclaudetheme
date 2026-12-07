@@ -1,0 +1,5 @@
+{
+  "name": "greenscreenclaudetheme",
+  "owner": { "name": "Arbitrary8481" },
+  "plugins": [{ "name": "green-screen", "source": "./" }]
+}
